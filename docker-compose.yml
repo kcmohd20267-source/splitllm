@@ -1,0 +1,52 @@
+# One-command deploy: SplitLLM API + Streamlit dashboard, both backed by
+# a local Ollama instance. Adjust FIREWORKS_API_KEY before going live.
+#
+#   docker compose up -d
+#   curl http://localhost:8000/health
+#   open http://localhost:8501
+
+services:
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-models:/root/.ollama
+    # Pull the default model on first start.
+    # Run `docker compose exec ollama ollama pull phi3` once after first boot.
+    restart: unless-stopped
+
+  splitllm-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - FIREWORKS_API_KEY=${FIREWORKS_API_KEY:-}
+      - LOCAL_URL=http://ollama:11434
+      - LOCAL_MODEL=phi3
+      - LOG_LEVEL=INFO
+      - MONTHLY_BUDGET_USD=50.0
+      - ENABLE_ADAPTIVE_THRESHOLD=true
+      - ENABLE_ADVERSARIAL_GUARD=true
+      - ENABLE_CIRCUIT_BREAKER=true
+      - ENABLE_DEAD_LETTER_QUEUE=true
+    depends_on:
+      - ollama
+    restart: unless-stopped
+
+  splitllm-dashboard:
+    build: .
+    command: ["splitllm", "dashboard", "--port", "8501"]
+    ports:
+      - "8501:8501"
+    environment:
+      - FIREWORKS_API_KEY=${FIREWORKS_API_KEY:-}
+      - LOCAL_URL=http://ollama:11434
+      - LOCAL_MODEL=phi3
+    depends_on:
+      - splitllm-api
+      - ollama
+    restart: unless-stopped
+
+volumes:
+  ollama-models:

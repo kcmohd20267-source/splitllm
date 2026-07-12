@@ -1,0 +1,191 @@
+{
+  "routing_accuracy": 75.0,
+  "eval_pass_rate": 65.0,
+  "fallback_rate": 35.0,
+  "cost_savings_pct": 45.60216508795669,
+  "latency_improvement_pct": 49.8235294117647,
+  "total_cost_splitllm": 0.0002814,
+  "total_cost_always_remote": 0.0005172999999999999,
+  "results": [
+    {
+      "query": "hi there",
+      "expected": "local",
+      "actual": "fallback",
+      "correct": false,
+      "eval_passed": false,
+      "latency_ms": 970.0,
+      "cost": 2.66e-05
+    },
+    {
+      "query": "what is 2 plus 2",
+      "expected": "local",
+      "actual": "local",
+      "correct": true,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "what is the capital of france",
+      "expected": "local",
+      "actual": "local",
+      "correct": true,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "tell me a joke",
+      "expected": "local",
+      "actual": "local",
+      "correct": true,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "list three fruits",
+      "expected": "local",
+      "actual": "local",
+      "correct": true,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "translate hello to french",
+      "expected": "local",
+      "actual": "local",
+      "correct": true,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "spell mississippi",
+      "expected": "local",
+      "actual": "local",
+      "correct": true,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "name a blue animal",
+      "expected": "local",
+      "actual": "local",
+      "correct": true,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "what time is it",
+      "expected": "local",
+      "actual": "local",
+      "correct": true,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "define photosynthesis",
+      "expected": "local",
+      "actual": "local",
+      "correct": true,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "explain step by step how a transformer a",
+      "expected": "remote",
+      "actual": "fallback",
+      "correct": true,
+      "eval_passed": false,
+      "latency_ms": 1000.0,
+      "cost": 4.55e-05
+    },
+    {
+      "query": "debug this python regex that fails on un",
+      "expected": "remote",
+      "actual": "fallback",
+      "correct": true,
+      "eval_passed": false,
+      "latency_ms": 1000.0,
+      "cost": 4.34e-05
+    },
+    {
+      "query": "optimize this sql query joining four tab",
+      "expected": "remote",
+      "actual": "fallback",
+      "correct": true,
+      "eval_passed": false,
+      "latency_ms": 1000.0,
+      "cost": 4.48e-05
+    },
+    {
+      "query": "design a rate limiter using the token bu",
+      "expected": "remote",
+      "actual": "fallback",
+      "correct": true,
+      "eval_passed": false,
+      "latency_ms": 1000.0,
+      "cost": 4.27e-05
+    },
+    {
+      "query": "implement a red black tree deletion in c",
+      "expected": "remote",
+      "actual": "fallback",
+      "correct": true,
+      "eval_passed": false,
+      "latency_ms": 1000.0,
+      "cost": 3.85e-05
+    },
+    {
+      "query": "derive the gradient of softmax cross ent",
+      "expected": "remote",
+      "actual": "local",
+      "correct": false,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "architect a multi tenant saas database s",
+      "expected": "remote",
+      "actual": "local",
+      "correct": false,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "explain cap theorem with distributed dat",
+      "expected": "remote",
+      "actual": "local",
+      "correct": false,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    },
+    {
+      "query": "write unit tests for a distributed lock ",
+      "expected": "remote",
+      "actual": "fallback",
+      "correct": true,
+      "eval_passed": false,
+      "latency_ms": 1000.0,
+      "cost": 3.99e-05
+    },
+    {
+      "query": "analyze the time complexity of memoized ",
+      "expected": "remote",
+      "actual": "local",
+      "correct": false,
+      "eval_passed": true,
+      "latency_ms": 120.0,
+      "cost": 0.0
+    }
+  ]
+}

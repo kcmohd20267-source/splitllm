@@ -1,0 +1,41 @@
+{
+  "code": {
+    "claude-sonnet": { "success_rate": 0.94, "avg_latency_ms": 1100, "avg_cost_usd": 0.0045, "avg_quality": 0.95, "samples": 47 },
+    "gpt-4o": { "success_rate": 0.91, "avg_latency_ms": 1200, "avg_cost_usd": 0.0063, "avg_quality": 0.93, "samples": 52 },
+    "llama3-70b": { "success_rate": 0.85, "avg_latency_ms": 850, "avg_cost_usd": 0.0007, "avg_quality": 0.88, "samples": 38 },
+    "qwen2.5": { "success_rate": 0.82, "avg_latency_ms": 180, "avg_cost_usd": 0.0, "avg_quality": 0.84, "samples": 61 },
+    "deepseek-coder": { "success_rate": 0.79, "avg_latency_ms": 160, "avg_cost_usd": 0.0, "avg_quality": 0.81, "samples": 29 },
+    "phi3": { "success_rate": 0.58, "avg_latency_ms": 120, "avg_cost_usd": 0.0, "avg_quality": 0.62, "samples": 33 },
+    "tinyllama": { "success_rate": 0.31, "avg_latency_ms": 80, "avg_cost_usd": 0.0, "avg_quality": 0.35, "samples": 28 }
+  },
+  "reasoning": {
+    "claude-sonnet": { "success_rate": 0.96, "avg_latency_ms": 1150, "avg_cost_usd": 0.0050, "avg_quality": 0.96, "samples": 41 },
+    "gpt-4o": { "success_rate": 0.93, "avg_latency_ms": 1300, "avg_cost_usd": 0.0070, "avg_quality": 0.94, "samples": 44 },
+    "llama3-70b": { "success_rate": 0.88, "avg_latency_ms": 870, "avg_cost_usd": 0.0007, "avg_quality": 0.89, "samples": 35 },
+    "gemma2": { "success_rate": 0.76, "avg_latency_ms": 220, "avg_cost_usd": 0.0, "avg_quality": 0.78, "samples": 26 },
+    "qwen2.5": { "success_rate": 0.71, "avg_latency_ms": 185, "avg_cost_usd": 0.0, "avg_quality": 0.75, "samples": 31 },
+    "phi3": { "success_rate": 0.64, "avg_latency_ms": 125, "avg_cost_usd": 0.0, "avg_quality": 0.66, "samples": 24 },
+    "tinyllama": { "success_rate": 0.22, "avg_latency_ms": 82, "avg_cost_usd": 0.0, "avg_quality": 0.28, "samples": 19 }
+  },
+  "math": {
+    "claude-sonnet": { "success_rate": 0.97, "avg_latency_ms": 1080, "avg_cost_usd": 0.0048, "avg_quality": 0.97, "samples": 38 },
+    "gpt-4o": { "success_rate": 0.95, "avg_latency_ms": 1250, "avg_cost_usd": 0.0068, "avg_quality": 0.95, "samples": 42 },
+    "llama3-70b": { "success_rate": 0.82, "avg_latency_ms": 840, "avg_cost_usd": 0.0007, "avg_quality": 0.85, "samples": 30 },
+    "qwen2.5": { "success_rate": 0.68, "avg_latency_ms": 178, "avg_cost_usd": 0.0, "avg_quality": 0.72, "samples": 25 },
+    "phi3": { "success_rate": 0.51, "avg_latency_ms": 122, "avg_cost_usd": 0.0, "avg_quality": 0.55, "samples": 21 }
+  },
+  "creative": {
+    "claude-sonnet": { "success_rate": 0.92, "avg_latency_ms": 1120, "avg_cost_usd": 0.0046, "avg_quality": 0.94, "samples": 33 },
+    "gpt-4o": { "success_rate": 0.89, "avg_latency_ms": 1280, "avg_cost_usd": 0.0065, "avg_quality": 0.92, "samples": 36 },
+    "llama3-70b": { "success_rate": 0.86, "avg_latency_ms": 860, "avg_cost_usd": 0.0007, "avg_quality": 0.88, "samples": 28 },
+    "gemma2": { "success_rate": 0.81, "avg_latency_ms": 215, "avg_cost_usd": 0.0, "avg_quality": 0.83, "samples": 24 },
+    "llama3.1": { "success_rate": 0.78, "avg_latency_ms": 200, "avg_cost_usd": 0.0, "avg_quality": 0.80, "samples": 22 }
+  },
+  "chat": {
+    "tinyllama": { "success_rate": 0.91, "avg_latency_ms": 80, "avg_cost_usd": 0.0, "avg_quality": 0.88, "samples": 55 },
+    "phi3": { "success_rate": 0.95, "avg_latency_ms": 120, "avg_cost_usd": 0.0, "avg_quality": 0.92, "samples": 48 },
+    "qwen2.5": { "success_rate": 0.93, "avg_latency_ms": 180, "avg_cost_usd": 0.0, "avg_quality": 0.90, "samples": 42 },
+    "gpt-4o": { "success_rate": 0.99, "avg_latency_ms": 1100, "avg_cost_usd": 0.0055, "avg_quality": 0.98, "samples": 39 },
+    "llama3-70b": { "success_rate": 0.97, "avg_latency_ms": 830, "avg_cost_usd": 0.0007, "avg_quality": 0.95, "samples": 35 }
+  }
+}
